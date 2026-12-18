@@ -1,5 +1,47 @@
 # Changelog
 
+## 1.1.0 (2026-12-18): ChatGPT compatibility
+
+A review of the package against today's ChatGPT, applied. The Full access note and its process-error recovery steps are unchanged.
+
+- **ChatGPT routes updated.** Recommended: the ChatGPT desktop app (Mac or Windows) with **Work** and its **built-in browser**. Also: ChatGPT web or mobile with the **cloud browser** (sign in to VideoExpress inside it by taking over the browser), a ChatGPT **Project** with `PLAYBOOK.md` as a source and a short loader as the Project instructions, and **Codex with browser control**. Removed: "Agent mode" (no longer a separate mode), ChatGPT Atlas (retired) and the custom GPT setup (custom GPTs are retiring).
+- **Where the prompts go:** a placement table in `CHATGPT_SETUP.md`. The short prompt goes in a chat message; neither prompt goes in Custom Instructions (1,500 characters on Free and Go, 5,000 on paid plans); `PROMPT_COMPACT.md` is a backup file or paste, not Project instructions.
+- **Playbook in four parts.** `PLAYBOOK.md` stays complete and now ends with an END OF PLAYBOOK marker line. The same text is published as four part files in `playbook/` (Sections 0–2, 3–4, 5–6, 7–9); if the full page comes back cut off, the agent loads the parts, and it may reload one part at the stage it needs.
+- **Reading supplied copies is allowed:** the playbook, examples and checkpoints pasted or attached in the chat, stored in the Project or present in the repository. Still no shell commands, scripts, installs or tests, and no reading of unrelated personal files.
+- **Production checkpoint and resume** (PLAYBOOK Section 2d): a progress ledger with the production title and start date, posted in the chat at least every five shots and at the end of each variation, plus a resume block. Clips are matched by variation code, shot number, the generation ID in the ledger and this production's creation time, never only because they are the newest with that shot number. Shot tags stay `A-S07 —`.
+- **Build order:** each variation is finished (generated, edited, saved, export queued) before the next starts. Order stays A, B, C, D. Every variation is its own project, named on its first **Save**; before **New**, the previous export must be listed in **My Videos**.
+- **Confirmations:** routine creative and production steps need no approval, but the agent respects any confirmation, security or takeover request from its own platform or from VideoExpress, pauses only for that action and resumes from its checkpoint. For sign-in, verification, Terms or the Consistent Character Disclaimer the user takes over the browser. The agent never asks for passwords or codes in chat and never accepts legal terms, buys credits, upgrades, changes billing or enables public sharing. The "No audits or approvals" replies are gone from the troubleshooting tables.
+- **"Both styles" rule, one wording:** the primary style is the user's named non-Realistic style, 3D cartoon if none was named or if they named Realistic; the second style is always Realistic. Only the requested aspect ratios are made ("4 videos when both ratios are selected"). Variation codes are never renumbered: vertical-only is A (and C), landscape-only is B (and D).
+- **Intake:** "surprise me" picks one premise and starts; "give me ideas" offers three one-line premises and waits.
+- **Statuses and delivery:** a variation is submission-complete, edit-ready or delivered; the delivery reports the real status of each requested variation.
+- **Retries:** stop after four tries without progress; check My AI Videos before resubmitting an unclear submission; an export still queued at the end of a session is reported as queued with resume steps.
+- **Editor fallback:** if clips can't be dragged onto the timeline, the agent saves the project, gives the ordered clip list and asks the user to take over that step. Fixed trims without playback are reported as estimates.
+- **Photo refusals (Route D):** a person's likeness is never recreated from a description when the refusal is about consent, age or identity. The troubleshooting reply for a real-person refusal now just states the facts.
+- **New troubleshooting rows:** browser takeover, checkpoint and resume, cut-off playbook, editor drag failure, queued export at session end, unclear submissions.
+- `CHATGPT_SETUP.md`, README, troubleshooting, `AGENTS.md`, `CLAUDE.md`, `GITHUB_UPLOAD.md`, both prompts, the playbook, the skill and the examples updated to match.
+
+### Corrected from the live test
+
+- **Menu ≡:** at narrower browser widths the top bar shows only **Save**, **Export Video** and **My Videos**; **New** and **Open** are in the **≡** menu at the top right, and the agent clicks only those two items there. A completion toast can cover the menu for about 10 seconds.
+- **Saving:** on a new project the first plain **Save** opens a **Save project** dialog with a **Project name:** field, so it names the project. **Save Project As** (under the Save arrow, possibly hidden) is used only if the arrow is visible and a name must change.
+- **Canvas after New** keeps no fixed default: the variation's canvas button is always clicked before any clip is dragged.
+- **Export dialog:** File name, Quality, Resolution, Format (defaults already High / FullHD / mp4, still checked); the button is **Create**. If **Export Video** opens a **Progress 1/1** box for an earlier export, the agent clicks **Close**, never **Stop**, waits about 30 seconds and tries again. Queued exports survive **New**; **My Videos** is a dialog with Play, Download and Delete, and Delete is never clicked.
+- **Hosting:** files are hosted for up to **50 days** (was "40 days").
+- **Ratio switch Warning:** switching ratio while a start image of the other shape is selected shows a Warning; the agent clicks **Close** and makes new images. A vertical anchor works as the reference for landscape images.
+- **Manual Video Length slider:** 3 to 10 s, starts at **5** (not 10) and keeps its value between shots; it is set and read back on every shot. "Automatically enhance my video prompt" is checked to be unticked rather than unticked. The app does not shorten the Image Prompt after Create Image.
+- **Picker:** single-click a folder (a double-click closes the picker); the first click on Reference Photo may only scroll it into view; "Empty." → Back. Tiles are captioned by their prompt's first words. Use from Library and Multi-Shot are left alone.
+- **Create Image returns two images** in a carousel at the top of the dialog; one is clicked (check mark) before Create Video.
+- **Timeline:** the first clip snaps to 00:00, so Auto Align Clips always runs. Zoom doubles per step; pixels per second are measured from a clip of known length (the fixed "40 px/s" is gone). Dragging a clip's right edge trims its tail; the trim carried into the export.
+- **Close-ups came out full-body:** the anchor and every close-up or medium close-up prompt now use an upper-body Bible line (hair, face, top, accessories) plus "framed from mid-chest up, legs and feet out of frame"; the anchor is regenerated once if it is not chest-up.
+- **Burned-in garbled caption:** a QC step before assembly scrubs every spoken clip and regenerates a captioned clip once with "The words are heard only, never shown: no captions, no subtitles, no lettering anywhere in the frame." New troubleshooting rows for this, full-body close-ups, the Progress box, New/Open in the ≡ menu and the ratio Warning.
+- **Consistency:** the character matched across 9:16 and 16:9, and the 16:9 frames were true wide compositions.
+
+### Live verification (2026-12-18)
+
+A small full run was done in the live app on 2026-12-18: a 3D cartoon test in 9:16 and 16:9, two shots each, from character anchor to two saved projects and two exports (1080×1920 and 1920×1080). Not yet verified live: a full-length 45-second drama, the Realistic style and 'both styles' (variations C and D), a co-star in the second reference slot, and a real uploaded photo (the test used an AI-generated portrait).
+
+Also still to confirm: everything listed under the base workflow's own "Not yet verified live" below.
+
 ## 1.0.0 (2026-12-18): first release of Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios
 
 Forked from [Christmas Mini Dramas](https://github.com/ai-playbooks/christmas-mini-dramas) 2.0.0. Everything in the base workflow stays (photo → character, style table, Christmas default theme, prompt-designed voices, fast pacing, dead-air trim, no preflight, no approval stops) except the changes below.
@@ -16,20 +58,9 @@ Forked from [Christmas Mini Dramas](https://github.com/ai-playbooks/christmas-mi
 - **Failure handling:** a failed variation never blocks the others. If credits run out mid-job, the agent stops generating, exports every variation whose shots are complete and says which are missing.
 - New example: `examples/variations-the-wrong-gift.md`. README, troubleshooting, AGENTS.md, CLAUDE.md, CHATGPT_SETUP.md and GITHUB_UPLOAD.md updated to match.
 
-### Checked in the live app (2026-12-18)
+### Live verification
 
-- **Stylize Character**: the six styles (Realistic, 3D Pixar, Anime, Comic Book, Line Art, Watercolor), **Create Image** and **Save Image**; the result is saved to **My AI Images**.
-- **Create Video From Prompt**: the **Landscape 16:9** and **Vertical 9:16** buttons, the five **Image Type** options, **Use Creative mode**, and a 16:9 start image made with **Image Type: 3D**.
-- The top-right menu has **New** and **Open**; **Save** and **Export Video** are buttons at the top of the editor.
-- Ticking **Use Consistent Character** shows the one-time **Disclaimer** with **I Agree**, which the user must click.
-
-### Not yet verified live
-
-No full run from intake to exported videos has been done yet, for this bonus skill or for the base workflow (Christmas Mini Dramas 2.0.0). It was written from the VideoExpress 3.5 screen maps and the base workflow. These points in particular need a signed-in run to confirm:
-- The **New** project step keeping the previous variation's queued export.
-- Likeness and voice matching between the 9:16 and 16:9 versions of the same story.
-- Realistic and 3D variations of the same story ("both styles").
-- Everything listed under the base workflow's own "Not yet verified live" below.
+See the 1.1.0 entry above for what was checked in the live app and what is still to confirm.
 
 ## Base workflow history (Christmas Mini Dramas)
 
