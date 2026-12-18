@@ -18,7 +18,7 @@ The user's **Style** answer picks one row. Missing → **3D cartoon**. With "bot
 | **2D cartoon** | none in the list: use **Smart Edit** (Section 4e, Route B) | **Image Type: 2D** | `2D hand-drawn cartoon` |
 | **Any other look** (claymation, pixel art, felt puppets…) | none: use **Smart Edit** (Section 4e, Route B) | **Image Type: Other** | `[user's style words]` |
 
-**Use Creative mode is ON for every style.** Set **Image Type** first, then tick Creative mode (ticking it greys out the dropdown). If **Use Creative mode** is already ticked (the dropdown is greyed out), untick it first, set **Image Type**, then tick **Use Creative mode** again. This always happens at C-S01 when you keep the dialog open after B, and when you switch from the primary-style anchors to the Realistic anchors in 4b. The reference image must be in the same style as the Image Type, which is why the photo is restyled first (except Realistic, where the photo already matches).
+**Use Creative mode is ON for every style.** Set **Image Type** first, then tick Creative mode (ticking it greys out the dropdown). If **Use Creative mode** is already ticked (the dropdown is greyed out), untick it first, set **Image Type**, then tick **Use Creative mode** again. This can happen whenever the dialog reopens with Creative mode still ticked (for example at C-S01, after B's edit), and always when you switch from the primary-style anchors to the Realistic anchors in 4b. The reference image must be in the same style as the Image Type, which is why the photo is restyled first (except Realistic, where the photo already matches).
 
 **STYLE TAG** (starts every Image Prompt, scenes and anchors) and **STYLE TAG SHORT** (starts every Video and Audio Prompt; it is the first clause of the STYLE TAG, so there is still one look). Use your row's pair:
 
@@ -77,7 +77,7 @@ In the Character Bible, the closing "[round / square / angular] shape language" 
 | Control | Setting | Note |
 |---|---|---|
 | Ratio button: **Vertical 9:16** or **Landscape 16:9** | click the one for this variation: **Vertical 9:16** for A, C and every anchor; **Landscape 16:9** for B, D | the start image's shape must match the ratio; re-check it at the first shot of every variation |
-| **Image Type** | your style row's Image Type | set FIRST; it resets to Human on reopen. Greyed out because Creative mode is still ticked (C-S01, Realistic anchors): untick **Use Creative mode**, set it, tick again |
+| **Image Type** | your style row's Image Type | set FIRST; it resets to Human on reopen. Greyed out because Creative mode is still ticked (dialog reopened with it ticked, Realistic anchors): untick **Use Creative mode**, set it, tick again |
 | **Use Creative mode** | **ON** | tick AFTER Image Type, because ticking it greys out the dropdown |
 | **Automatically enhance my image prompt** | OFF | |
 | **Use Consistent Character** | ON when a named character with an anchor is in the shot | slots per Section 5 step 6 |

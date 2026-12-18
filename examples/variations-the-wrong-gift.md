@@ -370,7 +370,7 @@ Project names:
 
 Each variation is assembled right after its own 15 shots are generated, in the order A → B → C → D, one project each:
 0. **Caption check first.** Play or scrub every spoken clip of this variation in **My AI Videos**. If any letters or a caption are drawn into the picture (the live test found a garbled subtitle burned into one spoken 9:16 clip), regenerate that clip once with the same prompt, the dialogue kept, and this sentence added right after the spoken line: `The words are heard only, never shown: no captions, no subtitles, no lettering anywhere in the frame.`
-1. Open the menu button (**≡**, top right) and click **New** to start a clean project (at narrower browser widths **New** and **Open** are only in that menu; click nothing else there). If a "generation … successfully completed" toast covers the top of the menu, wait for it to go or close it. For B, C and D, first confirm the previous variation's export is listed in **My Videos**; if you cannot confirm it, wait for it to finish.
+1. Open the menu button (**≡**, top right) and click **New** to start a clean project (at narrower browser widths **New** and **Open** are only in that menu; click nothing else there). If a "generation … successfully completed" toast covers the top of the menu, wait for it to go or close it. For B, C and D, first confirm the previous variation's project is listed under its name in **Open** and its export is listed in **My Videos** or its queue toast was seen; a queued export keeps running after **New**, so you need not wait for it to finish.
 2. Always click the canvas format above the preview, even if it already looks right (after **New** the canvas keeps no fixed default): **Vertical 9:16** for A and C, **Landscape 16:9** for B and D.
 3. From **Media Library** → **My Media** → **My AI Videos**, drag ONLY this variation's clips (titles starting `A-`, `B-`, `C-` or `D-`) onto track 1 in order S01 → S15. Match each card by code, shot number, the generation ID in the ledger and this production's creation time, never only because it is the newest card with that shot number. The first clip snaps to 00:00; later clips land where dropped.
 4. **Auto Align Clips**, then the dead-air trim to the Trim s column of `christmas-the-wrong-gift.md` (measure pixels per second from a clip of known length first; each **Zoom in** doubles the scale). For B, C and D start from A's trim amounts, then check each clip's first and last good frame. **Auto Align Clips** again after trimming.
@@ -382,15 +382,15 @@ If one variation cannot be finished, the others still go out, and the delivery g
 
 ## 8. Final delivery
 
-Each requested variation gets its real status: **delivered** (export and download link exist), **edit-ready** (all clips rendered, export queued or not yet done), **submission-complete** (every shot accepted, some still rendering), or incomplete / blocked with the reason. An example where the last export was still queued when the session ended:
+Each requested variation gets its real status (PLAYBOOK Section 8): **exported** (download link seen), **queued** (export in the queue), **saved project only**, **incomplete** (shots missing) or **blocked** (with the reason). An example where the last export was still queued when the session ended:
 
 ```
 ✅ **The Wrong Gift** — 3 of 4 versions exported, Christmas, 15 shots each.
-**A · 9:16 · 3D cartoon** — delivered · 44 s, 1080×1920 · 15/15 shots · trim checked by playback · Download: [link] · Project: "The Wrong Gift – 9:16 – 3D cartoon"
-**B · 16:9 · 3D cartoon** — delivered · 44 s, 1920×1080 · 15/15 shots · trim checked by playback · Download: [link] · Project: "The Wrong Gift – 16:9 – 3D cartoon"
-**C · 9:16 · Realistic** — delivered · 45 s, 1080×1920 · 15/15 shots · trim checked by playback · Download: [link] · Project: "The Wrong Gift – 9:16 – Realistic"
-**D · 16:9 · Realistic** — edit-ready, export queued · 15/15 shots · Project: "The Wrong Gift – 16:9 – Realistic" · To finish: open My Videos in a few minutes; if it is not listed, Open this project and click Export Video (High / FullHD / mp4).
+**A · 9:16 · 3D cartoon** — exported · 44 s, 1080×1920 · 15/15 shots · trim checked by playback · Download: [link] · Project: "The Wrong Gift – 9:16 – 3D cartoon"
+**B · 16:9 · 3D cartoon** — exported · 44 s, 1920×1080 · 15/15 shots · trim checked by playback · Download: [link] · Project: "The Wrong Gift – 16:9 – 3D cartoon"
+**C · 9:16 · Realistic** — exported · 45 s, 1080×1920 · 15/15 shots · trim checked by playback · Download: [link] · Project: "The Wrong Gift – 9:16 – Realistic"
+**D · 16:9 · Realistic** — queued · 15/15 shots · Project: "The Wrong Gift – 16:9 – Realistic" · To finish: open My Videos in a few minutes; if it is not listed, Open this project and click Export Video (High / FullHD / mp4).
 **Your character:** saved in Media Library → My AI Images
 ```
 
-When all four are exported, the first line reads `4 of 4 versions exported` and every line says delivered. VideoExpress hosts each download for up to 50 days. **My Videos** opens as a dialog inside the editor with Play, Download and Delete per row; never click Delete. Report each duration as read from the finished export, and say "approximate" instead of "checked by playback" for any variation trimmed with the fallback amounts.
+When all four are exported, the first line reads `4 of 4 versions exported` and every line says exported. VideoExpress hosts each download for up to 50 days. **My Videos** opens as a dialog inside the editor with Play, Download and Delete per row; never click Delete. Report each duration as read from the finished export, and say "approximate" instead of "checked by playback" for any variation trimmed with the fallback amounts.

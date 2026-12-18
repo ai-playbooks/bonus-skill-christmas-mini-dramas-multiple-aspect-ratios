@@ -72,9 +72,9 @@ If audio or motion cannot be inspected, these default amounts are estimates only
 | Clip | Remove start | Remove end | Result |
 |---|---|---|---|
 | 4 s, no dialogue | 0.5 s = 0.5 × PX | 1.0 s = 1.0 × PX | 2.5 s |
-| 5 s, dialogue | 0.3 s = 0.3 × PX | 0.9 s = 0.9 × PX | 3.8 s |
+| 5 s, dialogue | 0.3 s = 0.3 × PX | 1.0 s = 1.0 × PX | 3.7 s |
 
-Never go below 1.5 s (1.5 × PX) and never above 4 s. Because they protect the words, blind trims run a little long: a 45 s drama with 9 dialogue and 6 silent shots lands at about 49 s (9 × 3.8 + 6 × 2.5 = 49.2 s) instead of 45. Record every approximate trim in the ledger and say in the delivery that trimming and playback were approximate, not verified. If precise trimming cannot be done safely, keep the clips untrimmed and ask the user to take over the editor for that step.
+Never go below 1.5 s (1.5 × PX) and never above 4 s. Because they protect the words, blind trims run a little long: a 45 s drama with 9 dialogue and 6 silent shots lands at about 48 s (9 × 3.7 + 6 × 2.5 = 48.3 s) instead of 45. Record every approximate trim in the ledger and say in the delivery that trimming and playback were approximate, not verified. If precise trimming cannot be done safely, keep the clips untrimmed and ask the user to take over the editor for that step.
 
 ### Final pass
 Click **Auto Align Clips**, play from 0:00, and confirm there are no black frames, no gaps and no frozen holds.
@@ -106,8 +106,8 @@ About a third of the generated footage is dead air. Cutting it is what makes the
 
 Each variation (A 9:16, B 16:9, C 9:16, D 16:9) is its own project with its own clips, so each one is trimmed on its own timeline.
 
-- **One project per variation, one variation at a time.** Each variation is generated, trimmed, saved and its export queued before the next one starts. Run the caption check (Section 6) on this variation's spoken clips. Click **≡** → **New** (for a later variation, only after the previous export is listed in **My Videos**, or once it has finished), always click the canvas format (it keeps no fixed default after **New**), and drag in only the clips whose title starts with that variation's code (`B-S01 —`, `B-S02 —`…). Never mix codes on one timeline.
+- **One project per variation, one variation at a time.** Each variation is generated, trimmed, saved and its export queued before the next one starts. Run the caption check (Section 6) on this variation's spoken clips. Click **≡** → **New** (for a later variation, once the previous project is saved and its export is listed in **My Videos** or its queue toast was seen; a queued export keeps running after **New**), always click the canvas format (it keeps no fixed default after **New**), and drag in only the clips whose title starts with that variation's code (`B-S01 —`, `B-S02 —`…). Never mix codes on one timeline.
 - **Reuse the first variation's trim amounts as the starting point.** While trimming the first variation you build (A, or B for landscape-only), note the head and tail cut of every shot in the ledger (like the table in Section 7). For B, C and D, start from those amounts in seconds, for example with Method B, converted with the PX you measure on that timeline (never a fixed px/s figure).
 - **Then check each clip.** Every clip was generated separately, so its first word and its action can land at a different moment than in A. Step through each clip's first and last good frame and adjust. Never cut into a word, and never leave a frozen head or tail just because A's amount said so.
 - **16:9 pacing is the same.** Same cut lengths, same 2.5–3.5 s target per shot, same 1.5 s floor, same longer hook, heart beat and payoff. The wider frame does not mean slower cuts. Each variation's total runtime should land close to A's.
-- **Finish each project fully** (final **Auto Align Clips**, play from 0:00, no gaps, no black frames), then **Save** (on a new project it asks for the **Project name:**) `[Title] – [ratio] – [Style]`, **Export Video** → **Create**, post a checkpoint, and move to the next variation once its export is listed in **My Videos** (or has finished).
+- **Finish each project fully** (final **Auto Align Clips**, play from 0:00, no gaps, no black frames), then **Save** (on a new project it asks for the **Project name:**) `[Title] – [ratio] – [Style]`, **Export Video** → **Create**, post a checkpoint, and move to the next variation once its export is queued (queue toast seen or listed in **My Videos**).

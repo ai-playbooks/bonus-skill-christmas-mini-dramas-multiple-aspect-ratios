@@ -1,6 +1,6 @@
 # Snowed In (Anime, Christmas, 30 s)
 
-A complete worked example built to `PLAYBOOK.md` v2.0.0 in the **Anime** style row, to show how a non-default style changes the settings and the fixed texts. It uses Section 2b premise 3 (**Snowed In**) with a STAR and a CO-STAR made from two photos and one animal sidekick. The two people are invented for this example; their "photos" are described in words below and are not real photos.
+A complete worked example built to `PLAYBOOK.md` v1.1.0 in the **Anime** style row, to show how a non-default style changes the settings and the fixed texts. It uses Section 2b premise 3 (**Snowed In**) with a STAR and a CO-STAR made from two photos and one animal sidekick. The two people are invented for this example; their "photos" are described in words below and are not real photos.
 
 **Premise.** Christmas Eve, snowed in at the family cabin. MAYA wants out, and her grumpy older brother OWEN won't even talk to her. **Hook:** "The door won't open. Neither will you." **Twist (S07):** the soaking-wet mittens and the snow-caked shovel were Owen's: he has been secretly shovelling Maya's path to her car every morning. **Button:** their snowman collapses on cue, onto BISCUIT the beagle.
 

@@ -157,7 +157,7 @@ VOICE NAME = [age + gender voice], [pitch], [1–2 texture words], [pace], [ener
 - Photo characters: age and gender presentation follow the photo; everything else is designed. Never describe, imitate or ask for the real person's voice.
 - Never: a celebrity, actor or character name, "cartoon voice", "squeaky", "chipmunk", "baby voice", "robotic", "with an accent" (always a named accent), "musical", "sings".
 - Animal sidekick: no voice line; it makes animal sounds only (bark, huff, sneeze, collar jingle). A talking creature counts as a named character and gets a full voice line written as `a cheerful creature's voice, adult male, ...`.
-- The VOICE line reduces voice drift between clips; it can't remove it. Keeping the Create Video From Prompt dialog open from the first shot to the last also helps each voice stay the same.
+- The VOICE line reduces voice drift between clips; it can't remove it. Keeping the Create Video From Prompt dialog open from the first shot to the last shot of a variation also helps each voice stay the same.
 
 **Ready-made supporting VOICE lines.** Rename NAME to fit the story; keep every other word:
 ```
@@ -173,7 +173,7 @@ VOICE SNOWMAN = a cheerful creature's voice, adult male, bright and high, round,
 Only if the story asks for a child: `VOICE KID = a girl's voice, about nine years old, bright and high, crisp, quick natural pace, bouncy, speaking English with a neutral General American accent, animated-feature voice acting: clear, expressive delivery with crisp diction`. Pick lines that differ from the STAR's voice on at least two of age, pitch, texture, accent.
 
 **Paste, never paraphrase.** Each character has four fixed texts: the Character Bible line, the UPPER-BODY Bible line, the Short Tag and the VOICE line. Copy them character for character from the production record (Section 2d) every time, never from memory.
-- Image Prompt: the anchor and every close-up, extreme close-up, medium close-up or over-the-shoulder shot use the UPPER-BODY Bible line of every character visible (plus the mid-chest framing sentence on close-ups); medium, medium-wide and wide shots use the full Character Bible line.
+- Image Prompt: the anchor and every close-up, extreme close-up, medium close-up or over-the-shoulder shot use the UPPER-BODY Bible line of every character visible (plus the mid-chest framing sentence on extreme close-ups, close-ups and medium close-ups); medium, medium-wide and wide shots use the full Character Bible line.
 - Video and Audio Prompt: the Short Tag of every visible character, plus the full VOICE line of whoever speaks or makes a vocal sound (gasp, laugh, sigh) in that clip.
 One changed word gives a different face; one changed adjective gives a different voice.
 
@@ -254,7 +254,7 @@ One story becomes 1, 2 or 4 finished videos. Each variation has a code, its own 
 | **C** | 9:16 | second style | "both styles" and ratios include 9:16 |
 | **D** | 16:9 | second style | "both styles" and ratios include 16:9 |
 
-Primary style: with "both styles", the primary style is the user's named non-Realistic style, 3D cartoon if none was named or if they named Realistic. The second style is always Realistic. Only the requested aspect ratios are made. Without "both styles", the primary style is the user's style (default 3D cartoon). Build order is always A → B → C → D, skipping the codes you don't build. **Finish one variation completely** (generate every shot, edit, Save Project As, export queued) before starting the next. Each variation must be resumable on its own in a later session (Section 2d). Variation codes are never renumbered: with only one variation the code is still the one from the table (A for 9:16, B for 16:9); with both styles, vertical-only is A and C, landscape-only is B and D.
+Primary style: with "both styles", the primary style is the user's named non-Realistic style, 3D cartoon if none was named or if they named Realistic. The second style is always Realistic. Only the requested aspect ratios are made. Without "both styles", the primary style is the user's style (default 3D cartoon). Build order is always A → B → C → D, skipping the codes you don't build. **Finish one variation completely** (generate every shot, edit, save under its own name, export queued) before starting the next. Each variation must be resumable on its own in a later session (Section 2d). Variation codes are never renumbered: with only one variation the code is still the one from the table (A for 9:16, B for 16:9); with both styles, vertical-only is A and C, landscape-only is B and D.
 
 **Shared (written once, for every variation):** title, script, storyboard, shot list, lines, cast, theme kit, Short Tags, VOICE lines (only the closing VOICE clause differs for Realistic, Section 3), trim targets, shot count and lengths.
 
@@ -303,7 +303,7 @@ RESUME: The Wrong Gift for Nana (started 2026-12-18 14:05)
 Playbook: PLAYBOOK.md v1.1.0 (or the four part links)
 Variations: A 9:16 3D cartoon, B 16:9 3D cartoon. 15 shots each.
 Anchors: My AI Images, Newest: 1 NANA-3D, 2 STAR-3D.
-Done: A-S01–A-S05 rendered (IDs 48121–48127).
+Done: A-S01–A-S04 rendered (IDs 48121–48125); A-S05 rendering (ID 48127).
 Pending: A-S06–A-S15, A edit + export, then all of B.
 Next action: Section 5, generate A-S06 image.
 Production record: [paste the script, shot list, Bible lines, Short Tags, VOICE lines, theme kit and style settings here]

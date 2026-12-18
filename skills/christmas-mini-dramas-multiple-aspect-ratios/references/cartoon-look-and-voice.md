@@ -1,6 +1,6 @@
 # Look and voice (every style)
 
-The detail behind PLAYBOOK.md Sections 2, 2a, 3 and 6. Every text in a code block or table cell is copied from PLAYBOOK.md; if the two ever differ, PLAYBOOK.md wins. The drama is a **3D cartoon** by default; the user may name another style at intake, and one row below is then used for the whole drama. With **"both styles"**, two rows are used: 3D cartoon (variations A and B) and Realistic (C and D); each variation uses only its own row. Section 1a below shows how the texts change for 16:9.
+The detail behind PLAYBOOK.md Sections 2, 2a, 3 and 6. Every text in a code block or table cell is copied from PLAYBOOK.md; if the two ever differ, PLAYBOOK.md wins. The drama is a **3D cartoon** by default; the user may name another style at intake, and one row below is then used for the whole drama. With **"both styles"**, two rows are used: the primary style (the user's named non-Realistic style, 3D cartoon if none was named or if they named Realistic) for variations A and B, and Realistic for C and D; each variation uses only its own row. Section 1a below shows how the texts change for 16:9.
 
 ## 1. Style rows (copied from PLAYBOOK Section 3)
 

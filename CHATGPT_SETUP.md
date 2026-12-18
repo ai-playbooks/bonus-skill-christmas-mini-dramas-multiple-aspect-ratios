@@ -56,7 +56,7 @@ Open this repository in a Codex session that has browser control and ask: `Follo
 
 ## Where the two prompts go
 
-| Where | `SYSTEM_PROMPT.md` (short prompt, just under 6,000 characters) | `PROMPT_COMPACT.md` (about 16,500 characters) |
+| Where | `SYSTEM_PROMPT.md` (short prompt, just under 6,000 characters) | `PROMPT_COMPACT.md` (about 16,700 characters) |
 |---|---|---|
 | Message in an ordinary chat | Yes: paste everything below the line | Only as a backup when GitHub is unreachable. If ChatGPT turns the paste into an attachment, choose **Show in text field** where offered, or let it read the attachment |
 | Project instructions | No: use the short loader above | No: it may not fit |
@@ -74,7 +74,7 @@ Don't put your photo in the Project or the chat: upload it to VideoExpress as `S
    - `https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md` (Sections 7–9)
 3. It turns your photo into a character in your style, then makes one variation at a time: every shot, the edit, **Save** (named on the first save), and the export, before it starts the next. It posts a short checkpoint in the chat at least every five shots and at the end of each variation, so a stopped session can be resumed.
 4. Routine creative and production steps need no approval from you. ChatGPT or VideoExpress may still ask you to confirm an action or take over the browser: do that one thing, hand control back, and it carries on from its checkpoint. For sign-in, verification, VideoExpress's one-time Terms screen or the Consistent Character Disclaimer, take over and click it yourself. ChatGPT never accepts terms, buys credits, upgrades, changes billing or turns on public sharing for you.
-5. At the end you get one line per variation with its real status (delivered with a download link, export queued, or not finished and why).
+5. At the end you get one line per variation with its real status (exported with a download link, queued, saved project only, incomplete or blocked, and why).
 
 ## If something goes wrong
 
