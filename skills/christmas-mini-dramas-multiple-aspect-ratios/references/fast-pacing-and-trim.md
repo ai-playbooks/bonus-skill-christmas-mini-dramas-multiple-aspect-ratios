@@ -91,3 +91,13 @@ Click **Auto Align Clips**, play from 0:00, and confirm there are no black frame
 | **Total** | | **69.0** | | | **46.9** |
 
 About a third of the generated footage is dead air. Cutting it is what makes the drama feel fast.
+
+## 8. Trimming several variations
+
+Each variation (A 9:16, B 16:9, C 9:16, D 16:9) is its own project with its own clips, so each one is trimmed on its own timeline.
+
+- **One project per variation.** Click **New**, set the canvas format, and drag in only the clips whose title starts with that variation's code (`B-S01 —`, `B-S02 —`…). Never mix codes on one timeline.
+- **Reuse A's trim amounts as the starting point.** While trimming A, note the head and tail cut of every shot (like the table in Section 7). For B, C and D, start from those amounts, for example with Method B at 40 px/s.
+- **Then check each clip.** Every clip was generated separately, so its first word and its action can land at a different moment than in A. Step through each clip's first and last good frame and adjust. Never cut into a word, and never leave a frozen head or tail just because A's amount said so.
+- **16:9 pacing is the same.** Same cut lengths, same 2.5–3.5 s target per shot, same 1.5 s floor, same longer hook, heart beat and payoff. The wider frame does not mean slower cuts. Each variation's total runtime should land close to A's.
+- **Finish each project fully** (final **Auto Align Clips**, play from 0:00, no gaps, no black frames), then **Save**, **Export Video**, and move to the next variation without waiting for the export.

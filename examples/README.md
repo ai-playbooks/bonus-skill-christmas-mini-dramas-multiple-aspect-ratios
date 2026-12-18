@@ -6,6 +6,11 @@ Copy-ready productions built exactly to `PLAYBOOK.md`: same shot math, style row
 |---|---|---|---|---|---|---|
 | The Wrong Gift | [christmas-the-wrong-gift.md](christmas-the-wrong-gift.md) | 3D cartoon | Christmas | 45 s | 15 | JESS (photo), NANA ROSE, COUSIN DEV, PUDDING the corgi |
 | Snowed In | [christmas-snowed-in.md](christmas-snowed-in.md) | Anime | Christmas | 30 s | 10 | MAYA (photo), OWEN (co-star photo), BISCUIT the beagle |
+| The Wrong Gift, 4 variations | [variations-the-wrong-gift.md](variations-the-wrong-gift.md) | 3D cartoon + Realistic, each in 9:16 and 16:9 | Christmas | 45 s | 15 per variation (S01, S11, S12 written out) | JESS (photo), NANA ROSE, COUSIN DEV, PUDDING the corgi |
+
+## Variations
+
+This bonus skill makes one story as several finished videos. By default you get a vertical **9:16** (variation A) and a landscape **16:9** (B); reply "both styles" and each ratio also comes in Realistic (C and D), with 3D cartoon as the first style. The script, lines, cast, Short Tags and trim targets are written once. Each style gets its own anchors and style texts, and each variation gets its own start images, videos, project and export: a 9:16 clip is never cropped into 16:9. Every Video and Audio Prompt starts with the variation code and shot number (`A-S01 —`, `B-S01 —`…), so each project uses only its own clips. [variations-the-wrong-gift.md](variations-the-wrong-gift.md) shows all four versions of three shots side by side; the other packs are single-variation (A) and become B, C or D with the same swaps. Each extra variation uses about as many credits and as much time as the first.
 
 ## How to use
 

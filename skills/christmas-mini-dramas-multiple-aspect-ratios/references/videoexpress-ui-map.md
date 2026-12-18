@@ -1,9 +1,17 @@
 # VideoExpress UI map
 
-Observed live 2026-10-23; updated from the 2026-11-14 VideoExpress 3.5 capture. Labels are shown **bold**, exactly as they appear. If the UI changes, find the control by its visible text and keep going.
+Observed live 2026-10-23; updated from the 2026-11-14 VideoExpress 3.5 capture. Labels are shown **bold**, exactly as they appear. If the UI changes, find the control by its visible text and keep going. The parts added for this bonus skill (ratio buttons for 16:9, canvas-format switch, project menu) are taken from the VideoExpress 3.5 screen map and are marked where they are not yet verified live.
 
 ## Top bar
 **New** · **Open** · **Save** (its arrow opens **Save Project As** / **Export Project**) · **My Videos** · **Public Gallery** · **Workflows** · orange **Export Video** button.
+
+### Project menu (one project per variation)
+Taken from the VideoExpress 3.5 screen map; **not yet verified live** in this workflow.
+- **New**: starts a clean, empty project. Used before assembling each variation (A → B → C → D). The previous project is already saved and its export queued. That a queued export keeps running after **New** has not been seen live; check **My Videos** at the end.
+- **Open**: opens a saved project, for example to go back to a variation that needs a fix.
+- **Save**: saves the current project. Names: `[Title] – 9:16 – [Style]` or `[Title] – 16:9 – [Style]` (e.g. `The Wrong Gift – 16:9 – 3D cartoon`).
+- **Save Project As** (arrow next to **Save**): saves under a new name, or renames.
+- **Export Project** (arrow next to **Save**): not used in this workflow. Video files come from the orange **Export Video** button.
 
 ## Right sidebar
 **Media Library** · **Create with AI** · Import Media / Text to Speech · Text Animations · Filters · Fast Cut · Automatic Captions · Audio Cutter.
@@ -41,9 +49,9 @@ Menu entries include: **Create Video From Prompt** (Image to Video · Lipsync HD
 
 | Control | Default | Set it to |
 |---|---|---|
-| **Landscape 16:9** / **Vertical 9:16** | Vertical | **Vertical 9:16** |
+| **Landscape 16:9** / **Vertical 9:16** | Vertical | the variation's ratio: **Vertical 9:16** for A and C, **Landscape 16:9** for B and D; anchors always **Vertical 9:16** |
 | **Image Prompt** (textarea) | keeps last value | select all, delete, type the new prompt |
-| **Video and Audio Prompt** (textarea, "New – Multi-Shot" label) | keeps last value | select all, delete, type a new prompt starting with `S## —` |
+| **Video and Audio Prompt** (textarea, "New – Multi-Shot" label) | keeps last value | select all, delete, type a new prompt starting with the variation code and shot, e.g. `B-S07 —` |
 | **Image Type** (select) | **Image Type: Human** (resets at every open) | Your style row's Image Type (table below). Options: **Image Type: Human**, **Image Type: 2D**, **Image Type: 3D**, **Image Type: Photorealistic (Cinematic)**, **Image Type: Other**. Set it before Creative mode |
 | **Use Creative mode** | off | **ON** for every style. Ticking it greys out **Image Type**, so set Image Type first |
 | **Automatically enhance my image prompt** | **on** | **OFF** (it rewrites your character text). Deleting the prompt text can re-tick it: check again after typing |
@@ -55,6 +63,13 @@ Menu entries include: **Create Video From Prompt** (Image to Video · Lipsync HD
 | → **Video Only (No Sound)** | off | OFF |
 | → **Manual Video Length, sec** (slider 3–10) | off / 5 | ON, then set the slider to **4** (no dialogue) or **5** (dialogue) |
 | Buttons | | **Enhance Prompt** (don't use) · **Create Image** · **+ Consistent Character** · **Create Video** |
+
+### Ratio buttons (Vertical 9:16 / Landscape 16:9)
+Taken from the VideoExpress 3.5 screen map; the **Landscape 16:9** button inside Create Video From Prompt is **not yet verified live** in this workflow.
+- The two buttons sit in Create Video From Prompt (and in Smart Edit). The start image comes out in the shape of the selected ratio, and the video follows the start image. That is why every variation gets its own start images: a 9:16 clip is never cropped or reused for 16:9.
+- Click the button at every shot, and re-read which one is selected at the first shot of each variation. The dialog may keep or reset it, like the other fields.
+- Character anchors are reference images, so their own ratio does not matter: make every anchor in **Vertical 9:16** and use it in both ratios.
+- If the start image comes back in the wrong shape, the wrong button was selected: click the right one and **Create Image** again.
 
 **Image Type per style** (PLAYBOOK Section 3; **Image Type: Human** is never used):
 
@@ -86,7 +101,7 @@ Folders: **Audio**, **Default**, **Images**, **My AI Audio**, **My AI Images**, 
 - **Create Video** is often below the fold. Scroll inside the dialog with the mouse wheel.
 - The **Close** button is unreliable. Use the top-right **X**.
 - Element references go stale after every change. Re-read the page before each click so you don't toggle the wrong checkbox.
-- Generated images are 1088×1920 (vertical) and appear in a carousel, two per **Create Image**. Make sure the new one is selected (✓) before you click Create Video. Hover an image for its **Save Image** icon (toast: "saved in your Media Library in the category 'My AI Images'").
+- Generated images are 1088×1920 in vertical (the landscape size has not been seen live) and appear in a carousel, two per **Create Image**. Make sure the new one is selected (✓) before you click Create Video. Hover an image for its **Save Image** icon (toast: "saved in your Media Library in the category 'My AI Images'").
 - Creative mode can rewrite the Image Prompt text in the box. That's expected with Creative mode ON.
 - Keeping the dialog open from the first shot to the last helps each voice stay the same.
 
@@ -99,10 +114,11 @@ Folders: **Audio**, **Default**, **Images**, **My AI Audio**, **My AI Images**, 
 **Text to Speech**, **Voice Changer**, **Save Audio**, **Add voiceover**, **AI Sound Maker**, **Lipsync HD Video**, **Narration Video**. Voices and sound come only from the Video and Audio Prompt.
 
 ## Media Library
-**Media Library** → **My Media** tab → double-click the **My AI Videos** folder (sort **Newest**). Each card is titled with the start of its video prompt, which is why every prompt starts with `S## —`. Rendering clips show a **% ring**. Leave and re-enter the folder to refresh. Thumbnails can look cropped, so trust the title. Anchors and saved stylized images are in **My AI Images**; **Preview** opens a bigger view of an image.
+**Media Library** → **My Media** tab → double-click the **My AI Videos** folder (sort **Newest**). Each card is titled with the start of its video prompt, which is why every prompt starts with the variation code and shot number (`A-S07 —`, `B-S07 —`, `C-S07 —`, `D-S07 —`; with only one variation still `A-S07 —`). When assembling a variation, drag only the cards whose title starts with its code. Rendering clips show a **% ring**. Leave and re-enter the folder to refresh. Thumbnails can look cropped, so trust the title. Anchors and saved stylized images are in **My AI Images**; **Preview** opens a bigger view of an image.
 
 ## Timeline editor
 - **Preview** top-left, with the canvas buttons **Landscape 16:9** / **Vertical 9:16** above it. Player buttons: **Step backward**, **Play**, **Step forward**. The time readout shows whole seconds only.
+- **Canvas-format switch** (the two buttons above the preview, same labels as in the dialog; taken from the 3.5 screen map, not yet verified live with a 16:9 drama): after **New**, click **Vertical 9:16** for A and C or **Landscape 16:9** for B and D BEFORE dragging any clip in. The canvas must match the clips, or the video is letterboxed or cropped. Re-read which one is selected before export.
 - **Timeline toolbar:** Undo · Redo | **Zoom out** · **Zoom in** | Add track below · Add track at top | Copy · Paste · **Cut** (scissors, which splits the clip under the playhead; no selection needed) | Save current frame.
 - **Track row, left side:** **Auto Align Clips** (`+|+`, packs clips together and closes gaps) · Fast Cut Toggle · Mute · Disable video · trash. ⚠️ The trash icon deletes the whole TRACK. Never use it for a clip.
 - **Adding clips:** drag a thumbnail from My AI Videos onto track 1. It lands where you drop it, so click Auto Align Clips afterwards.
@@ -115,7 +131,8 @@ Folders: **Audio**, **Default**, **Images**, **My AI Audio**, **My AI Images**, 
 - **No audio waveform** on the timeline. Judge cut points from the preview frame and by playing the audio.
 - **Fast Cut** adds transitions only. Don't use it for dead-air removal.
 
-## Save and export
-1. **Save** (name the project `[Title] – Mini Drama`; use **Save Project As** to rename).
-2. **Export Video** → **High** / **FullHD** / **mp4** → server queue ("number N in the queue").
-3. **My Videos** lists the finished file with a download link. Files are hosted for 40 days.
+## Save and export (once per variation)
+1. **Save** (name the project `[Title] – 9:16 – [Style]` or `[Title] – 16:9 – [Style]`; use **Save Project As** to rename).
+2. **Export Video** → **High** / **FullHD** / **mp4** → server queue ("number N in the queue"). FullHD is 1080×1920 for 9:16 and 1920×1080 for 16:9.
+3. Do not wait for the export: click **New** and assemble the next variation.
+4. **My Videos** lists each finished file with a download link. Files are hosted for 40 days. Check that there is one file per variation at the end.

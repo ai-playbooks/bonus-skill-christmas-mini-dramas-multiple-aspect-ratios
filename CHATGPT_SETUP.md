@@ -1,4 +1,6 @@
-# Using this workflow in ChatGPT (Mac and Windows)
+# Using Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios in ChatGPT (Mac and Windows)
+
+This bonus skill makes one mini drama as several finished videos: a vertical 9:16 and a landscape 16:9 by default, and with "both styles" each ratio in 3D cartoon and Realistic. The ChatGPT setup is the same as for the base workflow, [Christmas Mini Dramas](https://github.com/ai-playbooks/christmas-mini-dramas).
 
 ## The one setting that matters: Full access
 ChatGPT's browser automation runs through a process launcher. In the default **Ask for approval** mode that launcher is sandboxed, and the browser tool can't start. You then see errors like:
@@ -19,16 +21,16 @@ Full access lets ChatGPT run commands and edit files without asking, so use it i
 ## Run the workflow
 0. Sign in to https://app.videoexpress.ai/ and upload your photo first: **Media Library** (right sidebar) → **My Media** → **Images** → **Upload file** → **+ Add files**, **Media name** `STAR - photo`, **Upload files**. It must be you or an adult who agreed; no children, celebrities or public figures.
 1. Open a **new chat** in the ChatGPT app with **Full access** selected and Agent/browser mode available.
-2. Paste the short prompt from `SYSTEM_PROMPT.md` (everything below the line, about 3,700 characters).
-3. ChatGPT's first message shows the Full access NOTE and asks for your photo, story and (optional) style, theme, co-star and length. Style is 3D cartoon unless you name another (Realistic, Anime, Comic book, Watercolor, 2D cartoon, or any look). Reply.
-4. ChatGPT opens the full instructions from this public GitHub repo in its browser (`https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/PLAYBOOK.md`, no login needed), then turns your photo into a character in your style, produces, trims and exports.
+2. Paste the short prompt from `SYSTEM_PROMPT.md` (everything below the line).
+3. ChatGPT's first message shows the Full access NOTE and asks for your photo, story and (optional) style, theme, co-star, length, aspect ratios and style variations. Style is 3D cartoon unless you name another (Realistic, Anime, Comic book, Watercolor, 2D cartoon, or any look). Aspect ratios are both 9:16 and 16:9 unless you say "only 9:16" or "only 16:9". Reply "both styles" to get every ratio in 3D cartoon and Realistic. Each variation uses about the same credits and time as one video. Reply.
+4. ChatGPT opens the full instructions from this public GitHub repo in its browser (`https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/PLAYBOOK.md`, no login needed), then turns your photo into a character in your style, produces each variation, trims and exports each one, and sends one download link per video.
 5. Sign in to VideoExpress, or accept its one-time Terms screen or Consistent Character disclaimer, when asked, then reply `done`.
 
 ## Optional: make it one click (Project or custom GPT)
 1. Create a ChatGPT **Project** (or a custom GPT → Configure).
 2. Paste the short prompt (below the line in `SYSTEM_PROMPT.md`) into its **Instructions**.
-   - Alternative: paste `PROMPT_COMPACT.md` (under 8,000 characters) to keep the core instructions there too, as a backup when GitHub is unreachable.
-3. Start each new chat in that project with Full access selected, and just type: `Story: … Style: … Theme: …` (Style and Theme optional; upload your photo as `STAR - photo` first)
+   - Alternative: paste `PROMPT_COMPACT.md` (about 11,300 characters, so a Project's Instructions, not a custom GPT's) to keep the core instructions there too, as a backup when GitHub is unreachable.
+3. Start each new chat in that project with Full access selected, and just type: `Story: … Style: … Theme: … Aspect ratios: … Style variations: …` (everything after Story optional; upload your photo as `STAR - photo` first)
 
 Don't upload the prompt as a Knowledge file. Put it in the Instructions box or the chat message. Don't put your photo in Knowledge either: upload it to VideoExpress as `STAR - photo`.
 

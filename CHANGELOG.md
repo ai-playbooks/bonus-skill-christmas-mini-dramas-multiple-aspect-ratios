@@ -1,8 +1,43 @@
 # Changelog
 
+## 1.0.0 (2026-12-18): first release of Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios
+
+Forked from [Christmas Mini Dramas](https://github.com/ai-playbooks/christmas-mini-dramas) 2.0.0. Everything in the base workflow stays (photo → character, style table, Christmas default theme, prompt-designed voices, fast pacing, dead-air trim, no preflight, no approval stops) except the changes below.
+
+- **New repo and name:** product **Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios**, agent persona **Christmas Mini Drama Producer (Multiple Aspect Ratios)**, repo `ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios`, skill `skills/christmas-mini-dramas-multiple-aspect-ratios/`, community slug `bonus-skill-christmas-mini-dramas-multiple-aspect-ratios`.
+- **One story, several finished videos ("variations").** Each variation is its own set of shots, its own saved VideoExpress project and its own export.
+- **Two new optional intake lines** after Length: **Aspect ratios** (default: both 9:16 and 16:9; or "only 9:16" / "only 16:9") and **Style variations** ("both styles" = 3D cartoon and Realistic; default one style). The intake says plainly that 2 variations use about 2× the credits and time, and 4 use about 4×. The optional fill-in lines in `SYSTEM_PROMPT.md` gain `Aspect ratios:` and `Style variations:`.
+- **Variation codes:** A = 9:16 primary style, B = 16:9 primary style, C = 9:16 second style, D = 16:9 second style. 1, 2 or 4 variations, built in order A → B → C → D. With "both styles" the pair is 3D cartoon + Realistic (a named non-Realistic style + Realistic if the user named one).
+- **Shared once:** title, script, storyboard, shot list, lines, cast, theme kit, Short Tags, VOICE lines (only the closing clause differs for Realistic), trim targets. **Per style:** Stylize Character, one anchor per character, STYLE TAG, AVOID LINE, Image Type, VOICE and MOUTH clauses. **Per variation:** every start image, every video, the project and the export. A 9:16 clip is never cropped or reused for 16:9.
+- **Ratio rules:** the 16:9 variations use **Landscape 16:9** in Create Video From Prompt and in the editor, say `horizontal 16:9` wherever the base says `vertical 9:16`, and add a wide-composition note to image prompts (subject on a third, set visible on both sides, nothing important in the outer 5% of the frame). Export 1080×1920 for 9:16 and 1920×1080 for 16:9.
+- **Shot tags carry the variation code:** `A-S07 —`, `B-S07 —`, `C-S07 —`, `D-S07 —`, so each variation's clips can be found in the Media Library.
+- **Assembly per variation:** **New** project → canvas format → only that variation's clips on track 1 → **Auto Align Clips** → dead-air trim (variation A's trim amounts as the starting point) → **Save** as `[Title] – 9:16 – [Style]` or `[Title] – 16:9 – [Style]` → **Export Video** → next variation without waiting for the export.
+- **Cards:** the production card lists the variations; the final delivery has one line per variation with duration, size, download link and project name.
+- **Failure handling:** a failed variation never blocks the others. If credits run out mid-job, the agent stops generating, exports every variation whose shots are complete and says which are missing.
+- New example: `examples/variations-the-wrong-gift.md`. README, troubleshooting, AGENTS.md, CLAUDE.md, CHATGPT_SETUP.md and GITHUB_UPLOAD.md updated to match.
+
+### Checked in the live app (2026-12-18)
+
+- **Stylize Character**: the six styles (Realistic, 3D Pixar, Anime, Comic Book, Line Art, Watercolor), **Create Image** and **Save Image**; the result is saved to **My AI Images**.
+- **Create Video From Prompt**: the **Landscape 16:9** and **Vertical 9:16** buttons, the five **Image Type** options, **Use Creative mode**, and a 16:9 start image made with **Image Type: 3D**.
+- The top-right menu has **New** and **Open**; **Save** and **Export Video** are buttons at the top of the editor.
+- Ticking **Use Consistent Character** shows the one-time **Disclaimer** with **I Agree**, which the user must click.
+
+### Not yet verified live
+
+No full run from intake to exported videos has been done yet, for this bonus skill or for the base workflow (Christmas Mini Dramas 2.0.0). It was written from the VideoExpress 3.5 screen maps and the base workflow. These points in particular need a signed-in run to confirm:
+- The **New** project step keeping the previous variation's queued export.
+- Likeness and voice matching between the 9:16 and 16:9 versions of the same story.
+- Realistic and 3D variations of the same story ("both styles").
+- Everything listed under the base workflow's own "Not yet verified live" below.
+
+## Base workflow history (Christmas Mini Dramas)
+
+The entries below are the history of the base workflow, [Christmas Mini Dramas](https://github.com/ai-playbooks/christmas-mini-dramas), which this bonus skill was forked from.
+
 ## 2.0.0 (2026-12-18): first release as christmas-mini-dramas
 
-- **New repo and name:** product **Christmas Mini Dramas**, agent persona **Christmas Mini Drama Producer**, repo `ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios`, skill `skills/christmas-mini-dramas-multiple-aspect-ratios/`. The history it inherits is listed below.
+- **New repo and name:** product **Christmas Mini Dramas**, agent persona **Christmas Mini Drama Producer**, repo `ai-playbooks/christmas-mini-dramas`, skill `skills/christmas-mini-dramas/`. The history it inherits is listed below.
 - **Style is a user input.** The intake asks for an optional **Style**: **3D cartoon** unless the user names another (Realistic, Anime, Comic book, Watercolor, 2D cartoon, or any look such as claymation or line art). One style for the whole drama. PLAYBOOK Section 3 has one row per style: **Stylize Character** preset, **Image Type**, STYLE NOUN, STYLE TAG, STYLE TAG SHORT, STYLE AVOID (plus a COMMON AVOID), the VOICE closing clause and the MOUTH CLAUSE. Rows: 3D cartoon (default), Realistic, Anime, Comic book, Watercolor, Line art, 2D cartoon and Any other look.
 - **Use Creative mode is ON for every style**, set after the style's **Image Type** (ticking Creative mode greys out the dropdown).
 - **Your photo → a character in your style.** The user uploads one photo to the VideoExpress Media Library as `STAR - photo` (co-star: `COSTAR - photo`). The agent runs **Stylize Character** with the style's preset (**Style: 3D Pixar** by default; Anime, Comic Book, Watercolor, Line Art), or **Smart Edit** for 2D cartoon and other looks; **Realistic** skips the restyle and uses the photo itself as the reference. It then builds a chest-up **character anchor** in *Create Video From Prompt*, with a likeness check (one retry) and fallbacks: Smart Edit → raw photo in **Reference Photo** → Bible-only character.
@@ -27,7 +62,7 @@ Nothing in v2.0.0 has been tested in the live app yet. It was written from the V
 - A prompt-designed voice holding across shots.
 - The non-default style rows (Realistic, Anime, Comic book, Watercolor, Line art, 2D cartoon, Any other look): presets, Image Types and style texts.
 
-## Inherited history (realistic-mini-dramas)
+## Base workflow's inherited history (realistic-mini-dramas)
 
 ### 1.1.1 (2026-10-23): Full access note first
 

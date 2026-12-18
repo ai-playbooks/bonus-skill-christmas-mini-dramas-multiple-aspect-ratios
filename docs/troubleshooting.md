@@ -1,4 +1,6 @@
-# Troubleshooting
+# Troubleshooting: Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios
+
+This bonus skill runs exactly like the base workflow, [Christmas Mini Dramas](https://github.com/ai-playbooks/christmas-mini-dramas), but makes one story as several videos (variations A to D). Problems specific to variations are in **Variations (9:16 and 16:9)** at the end.
 
 ## Why browser-only
 
@@ -13,7 +15,7 @@ Earlier versions of this workflow shipped a Python CLI, tests and an audit-first
 ### ChatGPT (recommended setup)
 1. **Turn on Full access:** ChatGPT **Settings → General → Permissions → Full access**, then choose **Full access** in the chat's permissions menu (Settings only adds it to the menu). Mac: allow Screen Recording and Accessibility if asked. Details in [CHATGPT_SETUP.md](../CHATGPT_SETUP.md).
 2. Open a **new chat** with Full access selected and Agent/browser mode available.
-3. Paste the **short prompt** from `SYSTEM_PROMPT.md` (everything below the line, about 3,700 characters). Its first message repeats the Full access NOTE and asks for your photo, story and (optional) style, theme, co-star and length. Style is 3D cartoon unless you name another (Realistic, Anime, Comic book, Watercolor, 2D cartoon, or any look).
+3. Paste the **short prompt** from `SYSTEM_PROMPT.md` (everything below the line). Its first message repeats the Full access NOTE and asks for your photo, story and (optional) style, theme, co-star, length, aspect ratios and style variations. Style is 3D cartoon unless you name another (Realistic, Anime, Comic book, Watercolor, 2D cartoon, or any look). Aspect ratios are both 9:16 and 16:9 unless you say "only 9:16" or "only 16:9"; "both styles" adds 3D cartoon and Realistic versions of each.
 4. The AI opens the full `PLAYBOOK.md` from GitHub in its browser (`https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/PLAYBOOK.md`). It's public, so no login is needed.
 5. Sign in to VideoExpress, or accept its one-time Terms screen or Consistent Character disclaimer, when asked, then reply `done`.
 
@@ -32,7 +34,7 @@ Earlier versions of this workflow shipped a Python CLI, tests and an audit-first
 - **Claude Code:** open this repo (`CLAUDE.md` loads automatically) in a session with a browser tool available, then paste the prompt or say "make a 3D cartoon mini drama of me" (or name another style: "an anime mini drama of me").
 
 ### Compact version
-If your platform limits instruction length, for example a custom GPT's instructions field, use `PROMPT_COMPACT.md` (under 8,000 characters) instead of the short prompt.
+If your platform limits instruction length, use `PROMPT_COMPACT.md` (about 11,300 characters) in a ChatGPT or Claude Project's instructions; it is too long for a custom GPT's 8,000-character field.
 
 ## Symptom → fix
 
@@ -47,9 +49,9 @@ If your platform limits instruction length, for example a custom GPT's instructi
 | **Login loop / keeps landing on the login page** | Sign in once in the same browser the agent controls, in the tab it opened. Then reply `done`. In ChatGPT agent mode, take over the agent's browser to sign in. Never paste your password into chat. |
 | **Terms of Service dialog** (first use) | The agent won't accept terms for you. Accept it in the open tab and reply `done`. It only appears once per account. |
 | **Consistent Character Disclaimer** (**I Agree**) | The agent won't accept it for you. Read it, click **I Agree** in the open tab and reply `done`. |
-| **Agent starts "auditing" or asks for approval** | Reply: "No audits or approvals. Follow Section 0 and continue production." Then start a fresh chat and paste the v2.0.0 prompt again; an older version may still be in context. |
+| **Agent starts "auditing" or asks for approval** | Reply: "No audits or approvals. Follow Section 0 and continue production." Then start a fresh chat and paste the v1.0.0 prompt again; an older version may still be in context. |
 | **Agent says it needs to read a file or run code** | It's using an old version or the file is attached. Paste the short prompt from `SYSTEM_PROMPT.md` in a new chat. It loads the playbook from GitHub in the browser. |
-| **Out of credits / upgrade screen** | Top up in the open tab and reply `done`. The agent continues where it stopped. |
+| **Out of credits / upgrade screen** | Top up in the open tab and reply `done`. The agent continues where it stopped. If you don't top up, see "Credits ran out partway" under Variations below. |
 
 ### Your photo and your character
 
@@ -89,6 +91,18 @@ If your platform limits instruction length, for example a custom GPT's instructi
 
 | Symptom | Fix |
 |---|---|
-| **Clips missing in My AI Videos** | They're still rendering (% ring) or the folder is stale. Leave **My AI Videos** and re-enter it. Clips are titled by their video prompt (`S01 —`, `S02 —`…). |
+| **Clips missing in My AI Videos** | They're still rendering (% ring) or the folder is stale. Leave **My AI Videos** and re-enter it. Clips are titled by their video prompt, starting with the variation code and shot number (`A-S01 —`, `B-S01 —`…). |
 | **Dead air / pauses still in the final video** | Tell the agent: "Do the dead-air trim pass again: trim every clip to its first motion/word and last action/word, Auto Align Clips, play the whole timeline, then re-export." If it can't play media, it uses the fixed fallback (no-dialogue: −0.5 s start / −1.0 s end; dialogue: −0.3 s / −0.6 s). |
 | **Export says "number N in the queue"** | Normal server queue. Wait. The finished file appears in **My Videos** with a download link (hosted 40 days). |
+
+### Variations (9:16 and 16:9)
+
+| Symptom | Fix |
+|---|---|
+| **A video has the wrong ratio** (a 16:9 export that is tall, or a 9:16 one that is wide) | The canvas format was not switched for that project. Tell the agent: "Open the [Title] – 16:9 – [Style] project, click **Landscape 16:9** above the preview (or **Vertical 9:16** for a 9:16 project), check the clips fill the frame, Save and export again." If the clips themselves have the wrong shape, the ratio button in **Create Video From Prompt** was wrong for those shots: regenerate them with the right button (**Vertical 9:16** for A and C, **Landscape 16:9** for B and D). |
+| **Clips from two variations are mixed in one video** | Clips were picked by position, not by title. Each clip's title starts with its code (`A-S07 —`, `B-S07 —`). Tell the agent: "In the [Title] – [ratio] – [Style] project, keep only clips whose title starts with [code], in S order, Auto Align Clips, trim, Save and export again." |
+| **Credits ran out partway** | The agent stops generating, then finishes and exports every variation whose shots are all done, and tells you which variations are missing. To get the missing ones, top up and reply: "Make variation [B/C/D] now from the same plan." The plan, anchors and finished clips are reused. |
+| **One variation failed** | The others are still delivered, with one line saying which variation failed and why. To retry it, reply: "Make variation [code] again from the same plan." |
+| **The 16:9 version looks cropped** (heads or props cut off at the sides, or black bars) | The 16:9 shots must be generated in **Landscape 16:9**, never cropped from the 9:16 clips. Check the 16:9 image prompts say `horizontal 16:9` and include the wide-composition note (subject on a third, the set visible on both sides, nothing important in the outer 5% of the frame), and that the project canvas is **Landscape 16:9**. Regenerate the cropped shots. |
+| **Face or voice differs between the 9:16 and 16:9 versions** | Every shot is generated again per variation, so a small drift can happen. Check the same anchor is in the **Reference Photo** slot and the same Character Bible and VOICE lines are pasted verbatim; regenerate only the shots that drift. |
+| **Only one video came back, but I wanted two** | You answered "only 9:16" or "only 16:9", or the other variation failed (see the delivery's last line). Reply: "Make variation B (16:9) now from the same plan." |

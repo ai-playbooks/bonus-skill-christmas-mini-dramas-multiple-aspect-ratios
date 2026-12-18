@@ -1,10 +1,10 @@
 # Look and voice (every style)
 
-The detail behind PLAYBOOK.md Sections 2, 2a, 3 and 6. Every text in a code block or table cell is copied from PLAYBOOK.md; if the two ever differ, PLAYBOOK.md wins. The drama is a **3D cartoon** by default; the user may name another style at intake, and one row below is then used for the whole drama.
+The detail behind PLAYBOOK.md Sections 2, 2a, 3 and 6. Every text in a code block or table cell is copied from PLAYBOOK.md; if the two ever differ, PLAYBOOK.md wins. The drama is a **3D cartoon** by default; the user may name another style at intake, and one row below is then used for the whole drama. With **"both styles"**, two rows are used: 3D cartoon (variations A and B) and Realistic (C and D); each variation uses only its own row. Section 1a below shows how the texts change for 16:9.
 
 ## 1. Style rows (copied from PLAYBOOK Section 3)
 
-The user's **Style** answer picks one row. Missing → **3D cartoon**. Everything in the row is fixed for the whole drama.
+The user's **Style** answer picks one row. Missing → **3D cartoon**. Everything in the row is fixed for every variation of that style.
 
 | Style | **Stylize Character** preset (Section 4a) | **Image Type** | STYLE NOUN |
 |---|---|---|---|
@@ -61,6 +61,38 @@ No plastic, waxy or glossy vinyl-toy skin, no photoreal pores or uncanny semi-re
 In the Character Bible, the closing "[round / square / angular] shape language" part is for drawn and 3D styles; leave it out for Realistic.
 
 If a prompt is refused or blocked for its wording: 3D cartoon: replace `3D Pixar-style` with `Premium 3D` in the STYLE TAG, STYLE TAG SHORT and STYLE NOUN for the rest of the drama, and continue. Other styles: remove any brand, studio or artist word the user's style brought in and describe the look in craft words.
+
+## 1a. Ratio and style per variation (RATIO PHRASE and COMPOSITION NOTE)
+
+| Code | Ratio | Style row | RATIO PHRASE |
+|---|---|---|---|
+| **A** | 9:16 | primary style | `vertical 9:16` |
+| **B** | 16:9 | primary style | `horizontal 16:9` |
+| **C** | 9:16 | second style | `vertical 9:16` |
+| **D** | 16:9 | second style | `horizontal 16:9` |
+
+Primary style = 3D cartoon when "both styles" (second = Realistic), otherwise the user's style. "both styles" with another named style (e.g. Anime) = that style + Realistic; if the named style is Realistic, the pair is 3D cartoon + Realistic.
+
+**RATIO PHRASE.** Wherever the style texts above say `vertical 9:16`, the 16:9 variations (B and D) say `horizontal 16:9`. That is three places: the end of the STYLE TAG, the end of the STYLE TAG SHORT, and `vertical 9:16 composition` in the image prompt template (PLAYBOOK Section 6). Every other word of the constants stays character for character. For example, the 3D cartoon STYLE TAG SHORT for B reads:
+```
+3D Pixar-style animated feature-film look, horizontal 16:9.
+```
+and the 3D cartoon STYLE TAG for B ends `... soft bounce light, shallow depth of field, horizontal 16:9.`
+
+**COMPOSITION NOTE** (one sentence in the Image Prompt, after the framing):
+- 9:16 (A, C): the base wording, `Dynamic composition, subject fills the frame.`
+- 16:9 (B, D):
+```
+Wide cinematic composition: subject on a third with clear lead room, the set visible on both sides, nothing important within the outer 5% of the frame.
+```
+- Two-character shots: in 16:9 both stand side by side at the same depth; in 9:16 they may be stacked in depth.
+- Same action, same props, same eyeline in both ratios. Only the framing around them changes.
+
+**What changes per STYLE** (written once per style, reused for both ratios of that style): Stylize Character (skipped for Realistic), the character anchors, STYLE TAG, STYLE TAG SHORT, AVOID LINE, STYLE NOUN, Image Type, VOICE closing clause, MOUTH CLAUSE, and the Bible line ending (no "shape language" for Realistic). So "both styles" means two anchors per character: one 3D, one Realistic (from the photo itself). Anchors are made in **Vertical 9:16** for every variation; an anchor is a reference image, so its own ratio does not matter.
+
+**What stays the same** in every variation: title, script, storyboard, shot list, lines, cast, theme kit (THEME TAG, THEME CUE), Short Tags, the VOICE lines up to the closing clause, trim targets, shot count and lengths.
+
+**Shot tag.** Every Video and Audio Prompt starts with the variation code and shot number, `A-S07 —`, `B-S07 —`, `C-S07 —`, `D-S07 —`, in place of the base `S07 —`.
 
 ## 2. The Christmas kit (default theme)
 

@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-This repository is a prompt package for making fast-paced 9:16 mini dramas (3D cartoon and Christmas by default; other styles such as Realistic, Anime, Comic book, Watercolor, 2D cartoon or any look on request) from the user's photo in VideoExpress. It contains no code to run.
+This repository is **Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios**, a prompt package for making fast-paced mini dramas from the user's photo in VideoExpress (3D cartoon and Christmas by default; other styles such as Realistic, Anime, Comic book, Watercolor, 2D cartoon or any look on request). One story is produced as several finished videos ("variations"): a vertical 9:16 and a landscape 16:9 by default, and with "both styles" each ratio in 3D cartoon and Realistic. Each variation has its own shots, its own saved project and its own export. It contains no code to run.
 
 - Follow `PLAYBOOK.md` exactly, starting at Section 1 (Intake).
 - Use a browser: the built-in browser in the Claude desktop app, or Claude in Chrome. Open https://app.videoexpress.ai/.
