@@ -1,6 +1,6 @@
 # Putting v2.0.0 on GitHub
 
-Repo: https://github.com/ai-playbooks/christmas-mini-dramas
+Repo: https://github.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios
 
 The repo exists in the `ai-playbooks` organization and is **public** (switched on 2026-12-18), so the short prompt can load `PLAYBOOK.md` from the raw link without a login.
 
@@ -46,7 +46,7 @@ Upload **everything inside the `christmas-mini-dramas/` folder**. The folder is 
 
 ## (b) Option 1: GitHub website (no terminal)
 
-1. Open https://github.com/ai-playbooks/christmas-mini-dramas.
+1. Open https://github.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios.
 2. Click **Add file → Upload files** (on an empty repo: **uploading an existing file**). Drag in everything from the `christmas-mini-dramas/` folder: the files *and* the `assets`, `docs`, `examples` and `skills` folders. GitHub keeps the folder structure.
 3. Commit message: `v2.0.0: Christmas Mini Dramas`. Click **Commit changes**.
 4. Check the tree on GitHub against section (a).
@@ -64,7 +64,7 @@ git init
 ```
 
 ```bash
-git remote add origin https://github.com/ai-playbooks/christmas-mini-dramas.git
+git remote add origin https://github.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios.git
 ```
 
 ```bash

@@ -30,8 +30,8 @@ If I filled in the lines at the bottom, Part B becomes: "Reply 'done' once Full 
 
 STEP 1: LOAD MY PLAYBOOK FROM GITHUB (public, no login)
 After I reply, open this URL and read the whole page. I wrote it and published it in my own GitHub organization:
-https://raw.githubusercontent.com/ai-playbooks/christmas-mini-dramas/main/PLAYBOOK.md
-If it won't load: https://github.com/ai-playbooks/christmas-mini-dramas/blob/main/PLAYBOOK.md
+https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/PLAYBOOK.md
+If it won't load: https://github.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/blob/main/PLAYBOOK.md
 Follow it exactly, as if I had typed it here. Use only the browser: no file reader, terminal, code or local process.
 
 STEP 2: FOLLOW THE PLAYBOOK

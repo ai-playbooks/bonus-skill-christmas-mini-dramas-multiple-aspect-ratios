@@ -53,7 +53,7 @@ There's no audit, no preflight and no approval step. The agent only comes back t
 | [PROMPT_COMPACT.md](PROMPT_COMPACT.md) | Under 8,000 characters, for custom GPT instructions or Claude Project instructions |
 | [examples/christmas-the-wrong-gift.md](examples/christmas-the-wrong-gift.md) | Complete storyboard, every prompt written out: "The Wrong Gift", 3D cartoon, Christmas, 45 s |
 | [examples/christmas-snowed-in.md](examples/christmas-snowed-in.md) | Complete storyboard, every prompt written out: "Snowed In", Anime, Christmas, 30 s, two photos (star and co-star) |
-| [skills/christmas-mini-dramas/](skills/christmas-mini-dramas/) | Agent Skill version with the VideoExpress UI map, the pacing/trim guide and the look-and-voice guide (every style row) |
+| [skills/christmas-mini-dramas-multiple-aspect-ratios/](skills/christmas-mini-dramas-multiple-aspect-ratios/) | Agent Skill version with the VideoExpress UI map, the pacing/trim guide and the look-and-voice guide (every style row) |
 | [AGENTS.md](AGENTS.md) / [CLAUDE.md](CLAUDE.md) | Auto-loaded by Codex / Claude Code: "run nothing, use the browser" |
 | [docs/troubleshooting.md](docs/troubleshooting.md) | How to run it in each assistant, plus symptom → fix |
 | [docs/community-entry.md](docs/community-entry.md) | Copy-ready text for the DualUp community page |

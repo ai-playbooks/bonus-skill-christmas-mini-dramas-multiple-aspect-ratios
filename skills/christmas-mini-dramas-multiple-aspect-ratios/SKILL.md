@@ -5,7 +5,7 @@ description: Turn the user's photo into a character in the style they choose (3D
 
 # Christmas Mini Drama Producer in VideoExpress
 
-The full recipe is `../../PLAYBOOK.md` at the repository root (public URL: https://raw.githubusercontent.com/ai-playbooks/christmas-mini-dramas/main/PLAYBOOK.md). Follow it exactly. It is self-contained.
+The full recipe is `../../PLAYBOOK.md` at the repository root (public URL: https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/PLAYBOOK.md). Follow it exactly. It is self-contained.
 
 The drama is a 3D cartoon by default. If the user names another style (Realistic, Anime, Comic book, Watercolor, 2D cartoon or any look), use that style's row from PLAYBOOK Section 3 for the whole drama.
 
